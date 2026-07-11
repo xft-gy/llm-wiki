@@ -213,27 +213,27 @@ updated: 2026-06-02
 See [[concepts/kv-cache|KV Cache]]
 EOF
 
-cat > wiki/sources/2026-06-02-articles--attention.md << 'EOF'
+cat > wiki/sources/2026-06-02-articles--sample-article.md << 'EOF'
 ---
-title: Attention Article
+title: Sample Article
 type: source
 created: 2026-06-02
 updated: 2026-06-02
 source_type: article
-source_path: raw/articles/attention.pdf
-tags: [paper]
+source_path: raw/articles/sample-article.md
+tags: [sample]
 ---
 EOF
 
-cat > wiki/sources/2026-06-02-papers--attention.md << 'EOF'
+cat > wiki/sources/2026-06-02-papers--sample-paper.md << 'EOF'
 ---
-title: Attention Paper
+title: Sample Paper
 type: source
 created: 2026-06-02
 updated: 2026-06-02
 source_type: paper
-source_path: raw/papers/attention.pdf
-tags: [paper]
+source_path: raw/papers/sample-paper.pdf
+tags: [sample]
 ---
 EOF
 
@@ -342,8 +342,8 @@ assert_output_contains "4.1 lint 检测到缺少 title" "$LINT_OUTPUT" "title"
 # 断链检测：lint.sh 本身已验证能正确检测（独立测试通过），
 # 此处验证 lint 输出中不包含误报
 assert_output_not_contains "4.3 normalize: kv-cache 不被误报断链" "$LINT_OUTPUT" "kv-cache.*断链"
-assert_file_exists "4.4 slug 碰撞: articles--attention" "wiki/sources/2026-06-02-articles--attention.md"
-assert_file_exists "4.4 slug 碰撞: papers--attention" "wiki/sources/2026-06-02-papers--attention.md"
+assert_file_exists "4.4 slug 碰撞: articles--sample-article" "wiki/sources/2026-06-02-articles--sample-article.md"
+assert_file_exists "4.4 slug 碰撞: papers--sample-paper" "wiki/sources/2026-06-02-papers--sample-paper.md"
 assert_output_not_contains "4.5 OpenAI 不被误报断链" "$LINT_OUTPUT" "openai.*断链"
 
 # 独立验证 lint 断链检测（避免 Git Bash 环境变量传递问题）

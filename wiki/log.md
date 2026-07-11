@@ -2,7 +2,7 @@
 title: Wiki 日志
 type: log
 created: 2026-06-02
-updated: 2026-06-02
+updated: 2026-07-11
 ---
 
 # Wiki 日志
@@ -12,10 +12,7 @@ updated: 2026-06-02
 - 模板: general
 - 创建 index.md、log.md、purpose.md、overview.md、reviews.md
 
-## [2026-06-02] ingest | Attention Is All You Need
-- 来源：raw/articles/attention-is-all-you-need.md
-- 新增来源摘要页：sources/2026-06-02-articles--attention-is-all-you-need.md
-- 新增实体页：entities/google-brain.md, entities/ashish-vaswani.md
-- 新增概念页：concepts/transformer.md, concepts/self-attention.md, concepts/multi-head-attention.md, concepts/positional-encoding.md
-- 更新 index.md, overview.md
-- 共影响 7 个 wiki 页面
+## [2026-07-11] reset | 清理示例内容
+- 移除仓库中预置的示例原文与生成 Wiki 页面
+- 保留目录结构、模板文件和 `.gitkeep`
+- 仓库恢复为适合新用户 clone 后直接自定义的纯净版本
